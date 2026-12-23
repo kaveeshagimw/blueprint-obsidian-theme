@@ -2,6 +2,10 @@
 
 A theme for [Obsidian](https://obsidian.md) for people who love engineering, architecture and systems thinking. Your notes look like engineering drawings: blueprint navy, a thin cyan grid, technical monospace lettering, outlined callouts, numbered sections and tables drawn like schedules on a sheet.
 
+Blueprint is free and always will be. If it has made your vault a nicer place to think, you can [buy me a coffee](https://buymeacoffee.com/kaveeshaonobsidian). It helps me keep this theme working as Obsidian changes, and make the next one.
+
+<a href="https://www.buymeacoffee.com/kaveeshaonobsidian"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
+
 ![Blueprint](./images/gallery-reading.png)
 
 ![Blueprint in light mode](./images/gallery-light-reading.png)
@@ -77,10 +81,6 @@ The theme bundles no fonts and fetches nothing. It uses the first of these that 
 - Reading and interface: **IBM Plex Sans**, Inter, or your system's sans-serif
 
 JetBrains Mono and IBM Plex Sans are free, and the theme looks best with them installed.
-
-## Support
-
-Blueprint is free and always will be. If it has made your vault a nicer place to think, you can [buy me a coffee](https://buymeacoffee.com/kaveeshaonobsidian). It helps me keep this theme working as Obsidian changes, and make the next one.
 
 ## Licence
 
