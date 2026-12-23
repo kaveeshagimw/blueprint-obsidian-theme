@@ -6,6 +6,7 @@
 | `gallery-reading.png` | Dark: title, title block, prose, a section heading, schedule table. Source of `screenshot.png` (cropped to the note column). |
 | `gallery-lists.png` | Dark: lists, checklist, minor headings, dimension rule, drafting callouts. |
 | `gallery-graph.png` | Dark: graph view on the drawing sheet, with border and title block. |
+| `gallery-light-reading.png` | Light (whiteprint): title, title block, prose, a section heading, schedule table. |
 
 Raw captures (`Screenshot *.png`) are git-ignored; only renamed copies are
 committed.

@@ -4,6 +4,8 @@ A theme for [Obsidian](https://obsidian.md) for people who love engineering, arc
 
 ![Blueprint](./images/gallery-reading.png)
 
+![Blueprint in light mode](./images/gallery-light-reading.png)
+
 <details>
 <summary>More screenshots</summary>
 
