@@ -2,7 +2,20 @@
 
 A theme for [Obsidian](https://obsidian.md) for people who love engineering, architecture and systems thinking. Your notes look like engineering drawings: blueprint navy, a thin cyan grid, technical monospace lettering, outlined callouts, numbered sections and tables drawn like schedules on a sheet.
 
-<!-- Screenshots go here once they are taken; see images/README.md. -->
+![Blueprint](./images/gallery-reading.png)
+
+<details>
+<summary>More screenshots</summary>
+
+**Lists, checklists and drafting callouts**
+
+![Lists, checklists and drafting callouts](./images/gallery-lists.png)
+
+**Graph view: the drawing sheet**
+
+![Graph view: the drawing sheet](./images/gallery-graph.png)
+
+</details>
 
 ## What it looks like
 

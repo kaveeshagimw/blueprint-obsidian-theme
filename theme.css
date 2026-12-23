@@ -1399,6 +1399,9 @@ button.mod-cta:hover {
 body {
   --bp-graph-threads: 0.32;
   --bp-graph-title: "NOTE NETWORK";
+  /* The sheet stops short of the bottom so Obsidian's floating status bar
+     doesn't cover the title block. */
+  --bp-graph-foot: 40px;
 }
 
 .theme-dark,
@@ -1439,7 +1442,7 @@ body {
 .workspace-leaf-content[data-type="graph"] > .view-content::before {
   content: "";
   position: absolute;
-  inset: 14px;
+  inset: 14px 14px var(--bp-graph-foot);
   z-index: -1;
   pointer-events: none;
   border: 1px solid var(--bp-line-hi);
@@ -1452,7 +1455,7 @@ body {
   content: "DRAWING\2003" var(--bp-graph-title) "\A SCALE\2003\2003\2003NTS\A SHEET\2003\2003\2003 01 / 01";
   position: absolute;
   right: 14px;
-  bottom: 14px;
+  bottom: var(--bp-graph-foot);
   z-index: -1;
   pointer-events: none;
   padding: 0.55rem 1rem;
