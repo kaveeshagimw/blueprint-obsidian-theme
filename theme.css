@@ -1090,13 +1090,6 @@ body {
   font-size: 0.86em;
 }
 
-/* Prose in a cell reads better in the text face; only figures need mono.
-   Cells that hold a link or emphasis are prose. */
-.markdown-rendered td:has(> a, > em, > strong) {
-  font-family: inherit;
-  font-size: inherit;
-}
-
 .markdown-rendered thead tr > :first-child,
 .markdown-rendered tbody tr > :first-child {
   border-inline-start-color: var(--bp-line-hi);

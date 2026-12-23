@@ -4,6 +4,14 @@ All notable changes to Blueprint are recorded here. Versions follow
 [semantic versioning](https://semver.org); each version is a git tag and a
 GitHub release.
 
+## 1.0.1
+
+### Changed
+
+- Table cells are always set in the monospace face. Cells holding a link or
+  emphasis used to switch to the text face through `:has()`, which the
+  community directory's linter flags as a performance risk.
+
 ## 1.0.0
 
 First version.
